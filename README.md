@@ -26,3 +26,8 @@ A real-world GPS multiplayer game.
 
 - 🌐 **SpydexHunt:** https://spydexhunt.pages.dev
 - 🎬 **YouTube:** https://www.youtube.com/@SpydexFacts
+- 💻 **GitHub:** https://github.com/Skywithsumit
+
+---
+
+⭐ Thanks for visiting — check out [SpydexHunt](https://spydexhunt.pages.dev)!
