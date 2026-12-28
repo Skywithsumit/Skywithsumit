@@ -5,6 +5,8 @@ Creating **Spydex Facts** animated shorts 🎬 and **Spydex Finds**.
 
 [![Play SpydexHunt](https://img.shields.io/badge/Play-SpydexHunt-2ea44f?style=for-the-badge)](https://spydexhunt.pages.dev) [![YouTube](https://img.shields.io/badge/YouTube-%40SpydexFacts-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SpydexFacts)
 
+> 🚧 Building in public — follow SpydexHunt development here, and Spydex Facts on YouTube.
+
 ## 🚀 Featured Project
 
 ### 🎮 [SpydexHunt](https://spydexhunt.pages.dev)
