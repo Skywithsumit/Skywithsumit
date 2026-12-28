@@ -8,7 +8,7 @@ Creating **Spydex Facts** animated shorts 🎬 and **Spydex Finds**.
 ## 🚀 Featured Project
 
 ### 🎮 [SpydexHunt](https://spydexhunt.pages.dev)
-A real-world GPS multiplayer game.
+A real-world GPS multiplayer game, built with React, TypeScript, Node.js, Socket.IO, PostgreSQL, Redis and MapLibre.
 
 **▶ Play live:** https://spydexhunt.pages.dev
 
